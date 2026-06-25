@@ -22,7 +22,3 @@ love source/ caminho/para/arquivo.azlj
 
 ---
 
-## Roadmap
-
-- [ ] `repeat` / blocos de repetição
-- [ ] `sprite` / `stamp` (sprites reutilizáveis)
