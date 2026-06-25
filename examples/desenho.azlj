@@ -1,0 +1,125 @@
+-- desenho_engenharia_nilena.azlj
+-- Tela tematica de Desenho para Engenharia para a Profa. Nilena
+
+size 256x128
+background #1E1E24   -- Fundo grafite-escuro (estilo prancheta digital/CAD)
+
+-- =============================================================================
+-- TITULO: DESENHO (Posicionado na lateral esquerda superior, X: 15 a 100)
+-- =============================================================================
+color #FFFFFF        -- Branco giz/nanquim para o titulo
+
+-- D
+line 15,20 15,40
+line 15,20 23,20
+line 23,20 26,24
+line 26,24 26,36
+line 26,36 23,40
+line 15,40 23,40
+
+-- E
+line 32,20 32,40
+line 32,20 40,20
+line 32,30 38,30
+line 32,40 40,40
+
+-- S
+line 54,20 46,20
+line 46,20 46,30
+line 46,30 54,30
+line 54,30 54,40
+line 54,40 46,40
+
+-- E
+line 60,20 60,40
+line 60,20 68,20
+line 60,30 66,30
+line 60,40 68,40
+
+-- N
+line 74,40 74,20
+line 74,20 82,40
+line 82,40 82,20
+
+-- H
+line 88,20 88,40
+line 96,20 96,40
+line 88,30 96,30
+
+-- O
+rect 102,20 112,40
+
+
+-- =============================================================================
+-- ELEMENTO CENTRAL: VISTA TECNICA DE ENGRENAGEM (X: 115 a 165)
+-- =============================================================================
+color #00ADB5        -- Azul cian/arquitetura para o desenho técnico
+
+-- Corpo principal e furos da engrenagem
+circle 140,55 20     -- Diametro externo
+circle 140,55 12     -- Diametro interno (eixo)
+circle 140,55 3      -- Furo central
+
+-- Dentes da engrenagem (Simulados com pequenas linhas radiais)
+line 140,31 140,35   -- Topo
+line 140,75 140,79   -- Base
+line 116,55 120,55   -- Esquerda
+line 160,55 164,55   -- Direita
+line 123,38 126,41   -- Diagonais
+line 154,69 157,72
+line 123,72 126,69
+line 154,38 157,41
+
+
+-- =============================================================================
+-- LATERAL DIREITA: PROJEÇÃO DE BLOCO MECÂNICO E LINHAS DE COTA (X: 180 a 245)
+-- =============================================================================
+color #878F99        -- Cinza para as linhas de projeção auxiliar
+rect 190,25 235,55   -- Bloco principal
+rect 195,30 210,42   -- Rebaixo tecnico da peça
+
+-- Linhas de Cota (Dimensionamento)
+color #FF5722        -- Laranja/Vermelho para destacar as cotas de medida
+line 190,63 235,63   -- Linha de extensão horizontal inferior
+line 190,60 190,66   -- Delimitador esquerdo
+line 235,60 235,66   -- Delimitador direito
+
+line 243,25 243,55   -- Linha de extensão vertical lateral
+line 240,25 246,25   -- Delimitador superior
+line 240,55 246,55   -- Delimitador inferior
+
+
+-- =============================================================================
+-- NOME: NILENA (Centralizado na parte inferior, X: 95 a 160)
+-- =============================================================================
+color #FFD700        -- Amarelo para o nome da professora
+
+-- N
+line 95,95 95,115
+line 95,95 103,115
+line 103,115 103,95
+
+-- I
+line 108,95 114,95
+line 111,95 111,115
+line 108,115 114,115
+
+-- L
+line 119,95 119,115
+line 119,115 127,115
+
+-- E
+line 132,95 132,115
+line 132,95 140,95
+line 132,105 138,105
+line 132,115 140,115
+
+-- N
+line 145,115 145,95
+line 145,95 153,115
+line 153,115 153,95
+
+-- A
+line 158,115 162,95
+line 162,95 166,115
+line 159,106 165,106

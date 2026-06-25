@@ -1,0 +1,152 @@
+-- calculo2_rui_vigelis_alta_res.azlj
+-- Tela temática de Cálculo II com resolução expandida
+
+size 256x128
+background #10221A   -- Fundo verde-escuro fosco (estilo quadro negro acadêmico)
+
+-- =============================================================================
+-- TÍTULO: CÁLCULO 2 (Centralizado na metade superior)
+-- =============================================================================
+color #FFFFFF        -- Giz Branco para o título principal
+
+-- C
+line 80,20 70,20
+line 70,20 70,36
+line 70,36 80,36
+
+-- Á (Letra + Acento)
+line 88,14 90,11     -- Acento agudo
+line 85,36 85,24
+line 85,24 91,24
+line 91,24 91,36
+line 85,30 91,30
+
+-- L
+line 96,20 96,36
+line 96,36 104,36
+
+-- C
+line 114,20 108,20
+line 108,20 108,36
+line 108,36 114,36
+
+-- U
+line 119,20 119,36
+line 119,36 126,36
+line 126,36 126,20
+
+-- L
+line 131,20 131,36
+line 131,36 139,36
+
+-- O
+rect 144,20 152,36
+
+-- número 2
+line 160,20 167,20
+line 167,20 167,27
+line 167,27 160,36
+line 160,36 168,36
+
+
+-- =============================================================================
+-- NOME: RUI VIGÉLIS (Posicionado na parte inferior)
+-- =============================================================================
+color #FFD700        -- Giz Amarelo para destacar o nome do professor
+
+-- R
+line 75,90 75,108
+line 75,90 83,90
+line 83,90 83,98
+line 75,98 83,98
+line 79,98 84,108
+
+-- U
+line 90,90 90,108
+line 90,108 97,108
+line 97,108 97,90
+
+-- I
+line 102,90 108,90
+line 105,90 105,108
+line 102,108 108,108
+
+-- V
+line 116,90 120,108
+line 120,108 124,90
+
+-- I
+line 129,90 135,90
+line 132,90 132,108
+line 129,108 135,108
+
+-- G
+line 148,90 140,90
+line 140,90 140,108
+line 140,108 148,108
+line 148,108 148,99
+line 145,99 148,99
+
+-- É (Letra + Acento)
+line 155,85 157,81   -- Acento agudo
+line 153,90 153,108
+line 153,90 160,90
+line 153,99 159,99
+line 153,108 160,108
+
+-- L
+line 165,90 165,108
+line 165,108 172,108
+
+-- I
+line 177,90 183,90
+line 180,90 180,108
+line 177,108 183,108
+
+-- S
+line 193,90 187,90
+line 187,90 187,98
+line 187,98 193,98
+line 193,98 193,108
+line 193,108 187,108
+
+
+-- =============================================================================
+-- GRÁFICOS E ELEMENTOS EXTRAS DE CÁLCULO II (Nas laterais livres)
+-- =============================================================================
+
+-- Canto Esquerdo: Símbolo clássico de Integral Tripla de Volume
+color #E5A93C        -- Giz Laranja/Bege para equações laterais
+line 25,30 22,30     -- Integral 1
+line 22,30 22,45
+line 22,45 19,60
+line 19,60 19,75
+line 19,75 16,75
+
+line 32,30 29,30     -- Integral 2
+line 29,30 29,45
+line 29,45 26,60
+line 26,60 26,75
+line 26,75 23,75
+
+line 39,30 36,30     -- Integral 3
+line 36,30 36,45
+line 36,45 33,60
+line 33,60 33,75
+line 33,75 30,75
+
+-- Região de integração 'W' abaixo das integrais
+line 25,82 28,82
+line 25,82 25,87
+line 25,85 27,85
+line 28,82 28,87
+
+-- Canto Direito: Curvas de nível/Gráfico de Contorno (Funções z = f(x,y))
+color #4A90E2        -- Giz Azul para o desenho geométrico
+circle 220,55 30     -- Curva externa f(x,y) = c1
+circle 220,55 20     -- Curva intermediária f(x,y) = c2
+circle 220,55 10     -- Pico/Centro f(x,y) = c3
+
+-- Linhas de gradiente/eixos cruzando o contorno de leve
+line 185,55 255,55
+line 220,20 220,90
